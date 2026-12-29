@@ -1,0 +1,34 @@
+# Copy this file to config/settings.yaml and replace placeholder paths.
+# Do not commit config/settings.yaml or config/local_settings.yaml.
+
+ollama:
+  host: http://127.0.0.1:11434
+  model: qwen2.5-coder:14b-instruct
+  fallback_model: qwen2.5-coder:7b
+  embed_model: nomic-embed-text
+  timeout_sec: 120
+  temperature: 0.0
+
+runtime:
+  cooldown_sec: 2
+  max_retries: 3
+  default_seed: 42
+
+paths:
+  blender_executable: "C:/Program Files/Blender Foundation/Blender 4.2/blender.exe"
+  unity_executable: "C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Unity.exe"
+  target_unity_repo_path: "C:/path/to/CoopNakliye"
+  export_dir: exports
+  catalog_dir: catalog
+  rag_index_dir: rag/index
+
+unity:
+  version: "6000.7.1f1"
+  mission_json_folder: "Assets/StreamingAssets/Missions"
+  generated_models_folder: "Assets/Models/Generated"
+  read_only: true
+
+rag:
+  backend: faiss_bm25
+  embedding_dim: 256
+  top_k: 6

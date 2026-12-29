@@ -1,0 +1,53 @@
+# Secrets and local env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.token
+secrets/
+credentials.json
+
+# Local machine settings (personal paths)
+config/settings.yaml
+config/local_settings.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+ENV/
+
+# Local RAG / vector indexes
+rag_db/
+rag/index/
+chroma/
+.chroma/
+*.faiss
+*.chroma/
+*.npy
+
+# Generated production outputs (keep folder only)
+exports/*
+!exports/.gitkeep
+
+# Backups / OS / editor
+*.bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Blender temp
+*.blend1
+*.blend2
